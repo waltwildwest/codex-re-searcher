@@ -1,0 +1,26 @@
+{
+  "name": "re-searcher",
+  "version": "0.1.0",
+  "description": "Research with recall-first answers, cached sources, quote-verified claims, and a git-backed local vault.",
+  "author": {
+    "name": "Walter Homs",
+    "url": "https://github.com/waltwildwest"
+  },
+  "homepage": "https://github.com/waltwildwest/codex-re-searcher",
+  "repository": "https://github.com/waltwildwest/codex-re-searcher",
+  "license": "MIT",
+  "keywords": ["codex", "research", "sources", "knowledge-vault"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Re-searcher",
+    "shortDescription": "Persistent, source-grounded research",
+    "longDescription": "Recalls prior findings before browsing, separates quick answers from reusable research, and keeps claims auditable in a local git-backed vault.",
+    "developerName": "Walter Homs",
+    "category": "Research",
+    "capabilities": ["Read", "Write", "Network"],
+    "defaultPrompt": [
+      "Research this question and reuse anything already in my vault.",
+      "Recall what we previously found about this topic."
+    ]
+  }
+}

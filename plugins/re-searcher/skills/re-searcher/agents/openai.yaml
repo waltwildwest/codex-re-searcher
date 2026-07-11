@@ -1,0 +1,4 @@
+interface:
+  display_name: "Re-searcher"
+  short_description: "Research with a persistent local vault"
+  default_prompt: "Use $re-searcher to research this question and reuse prior findings."
